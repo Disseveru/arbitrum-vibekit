@@ -25,7 +25,7 @@
     "cors": "^2.8.5",
     "dotenv": "catalog:",
     "express": "catalog:",
-    "nanoid": "^5.0.7",
+    "nanoid": "^5.1.16",
     "zod": "catalog:"
   },
   "devDependencies": {

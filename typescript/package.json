@@ -68,7 +68,7 @@
     "glob": "^11.0.3",
     "globals": "^16.1.0",
     "husky": "^9.1.7",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.1",
     "mocha": "^10.2.0",
     "mocha-suppress-logs": "^0.5.1",
     "openai": "^6.8.1",
