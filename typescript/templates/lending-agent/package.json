@@ -29,7 +29,7 @@
     "zod": "catalog:",
     "ember-api": "workspace:*",
     "express": "catalog:",
-    "nanoid": "^5.0.7",
+    "nanoid": "^5.1.16",
     "viem": "^2.26.3"
   },
   "devDependencies": {
